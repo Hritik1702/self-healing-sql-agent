@@ -1,4 +1,4 @@
-#Self-Healing Text-to-SQL Agent
+# Self-Healing Text-to-SQL Agent
 
 A production-grade AI agent that converts natural language questions into SQL queries, executes them, and **automatically fixes itself** when queries fail — no human intervention needed.
 
